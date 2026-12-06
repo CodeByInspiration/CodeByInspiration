@@ -31,6 +31,7 @@ Projects that reflect my growth as a developer.
 
 🌐 Connect With Me
 GitHub: @CodeByInspiration
+
 LinkedIn: https://www.linkedin.com/in/dev-gupta
 
 Thanks for visiting my profile! Feel free to explore my repositories and follow my journey.
