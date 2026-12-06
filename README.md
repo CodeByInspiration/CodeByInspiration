@@ -1,3 +1,4 @@
+![logo](file_00000000fe808211baee2d669cc9538b.png)
 <h1 align="centre">Hi, I'm Dev Gupta 😎 </h1>
 
 B.Tech CSE Student | Aspiring Software Developer | Lifelong Learner
