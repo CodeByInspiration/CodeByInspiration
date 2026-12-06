@@ -1,4 +1,4 @@
-Hi, I'm Dev Gupta 👋
+<h1 align="centre">Hi, I'm Dev Gupta 😎 </h1>
 
 B.Tech CSE Student | Aspiring Software Developer | Lifelong Learner
 Welcome to my GitHub profile! I'm a first-year Computer Science and Engineering student passionate about technology, programming, problem-solving, and continuous learning.
