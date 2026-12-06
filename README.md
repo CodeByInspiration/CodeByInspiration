@@ -5,11 +5,17 @@ Welcome to my GitHub profile! I'm a first-year Computer Science and Engineering 
 I believe every great innovation begins with an idea and the inspiration to build it.
 
 🚀 About Me
+
 🎓 Pursuing B.Tech in Computer Science & Engineering.
+
 🌱 Currently building my foundation in programming and computer science.
+
 💻 Exploring software development and problem-solving.
+
 🎯 Focused on learning, experimenting, and building practical projects.
+
 🤝 Open to learning, collaboration, and connecting with fellow developers.
+
 ⚡ My philosophy: "Inspired by ideas. Driven by code. Focused on creating impact."
 
 🛠️ Technologies & Tools
@@ -26,6 +32,7 @@ Projects that reflect my growth as a developer.
 🌐 Connect With Me
 GitHub: @CodeByInspiration
 LinkedIn: https://www.linkedin.com/in/dev-gupta
+
 Thanks for visiting my profile! Feel free to explore my repositories and follow my journey.
 
 ## 🌐 Socials:
