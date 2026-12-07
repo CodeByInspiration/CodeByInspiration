@@ -1,0 +1,40 @@
+name: Generate Matrix Contribution Rain
+
+on:
+  schedule:
+    # Runs every day at 00:00 UTC
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate Matrix Rain SVG
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: CodeByInspiration
+          OUTPUT_PATH: /tmp/matrix-rain.svg
+        run: python3 scripts/generate_matrix_rain.py
+
+      - name: Push SVG to output branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan output
+          git rm -rf . >/dev/null 2>&1 || true
+          mv /tmp/matrix-rain.svg ./matrix-rain.svg
+          git add matrix-rain.svg
+          git commit -m "chore: update matrix contribution rain"
+          git push -f origin output
