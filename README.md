@@ -1,5 +1,11 @@
 ![logo](file_00000000fe808211baee2d669cc9538b.png)
-<h1 align="centre">Hi, I'm Dev Gupta 😎 </h1>
+
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&duration=3000&pause=1000&color=39FF14&center=true&vCenter=true&width=700&height=70&lines=Hi%2C+I'm+Dev+Gupta+%F0%9F%98%8E;Welcome+to+CodeByInspiration;B.Tech+CSE+Student+%F0%9F%9A%80"
+    alt="Animated introduction"
+  />
+</p>
 
 B.Tech CSE Student | Aspiring Software Developer | Lifelong Learner
 Welcome to my GitHub profile! I'm a first-year Computer Science and Engineering student passionate about technology, programming, problem-solving, and continuous learning.
