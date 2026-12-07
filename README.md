@@ -58,6 +58,8 @@ Thanks for visiting my profile! Feel free to explore my repositories and follow 
 
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=CodeByInspiration&limit=5&theme=dark&combine_all_yearly_contributions=true)
+[https://raw.githubusercontent.com/CodeByInspiration/CodeByInspiration/output/matrix-rain.svg]
+
 
 ---
 [![](https://komarev.com/ghpvc/?username=CodeByInspiration&icon=0&color=0)](https://visitcount.itsvg.in)
