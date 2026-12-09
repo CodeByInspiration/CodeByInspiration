@@ -37,7 +37,7 @@ Experiments with new technologies.
 Projects that reflect my growth as a developer.
 
 🌐 Connect With Me
-GitHub: @CodeByInspiration
+GitHub: https://github.com/CodeByInspiration
 
 LinkedIn: https://www.linkedin.com/in/dev-gupta
 
