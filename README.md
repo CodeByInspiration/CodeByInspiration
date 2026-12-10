@@ -42,7 +42,6 @@ GitHub: https://github.com/CodeByInspiration
 LinkedIn: https://www.linkedin.com/in/dev-gupta
 
 Thanks for visiting my profile! Feel free to explore my repositories and follow my journey.
-
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/in/dev-gupta) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:devsamiti09@gmail.com ) 
 
